@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Speech Translator</string>
+
+    <string-array name="language_options">
+        <item>Spanish (Tây Ban Nha)</item>
+        <item>French (Pháp)</item>
+        <item>German (Đức)</item>
+    </string-array>
+</resources>
